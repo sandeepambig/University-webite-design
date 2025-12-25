@@ -5,13 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
 </head>
 <body>
 
     <section class="header">
        <nav>
           <a href="index.html"><img src="images/logo.png"></a>
-          <div class="nav-links">
+          <div class="nav-links" id="navLinks">
+            <i class="fa fa-times" onclick="hidemenu()"></i>
             <ul>
                 <li> <a href="">HOME</a></li>
                 <li> <a href="">ABOUT</a></li>
@@ -20,15 +23,28 @@
                 <li> <a href="">CONTACT</a></li>
             </ul>
           </div>
+          <i class="fa fa-bars" onclick="showmenu()"></i>
 
        </nav>
 
        <div class="text-box">
          <h1>Worlds Biggest University</h1>
          <p>Making webiste is now one of the easiest thing in the world . You just need to learn HTML , CSS ,<br>Javascript and you are good to go</p>
-         <a href="">Visit us To know more</a>
+         <a href="" class="hero-btn">Visit us To know more</a>
        </div>
     </section>
     
+    <script>
+     var navLinks = document.getElementById("navLinks");
+
+     function showmenu(){
+
+      navLinks.style.right = "0";
+     }
+
+     function hidemenu(){
+      navLinks.style.right= "-200px";
+     }
+    </script>
 </body>
 </html>
